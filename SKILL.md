@@ -1,11 +1,11 @@
 ---
 name: directing-stickman-videos
-description: Turn topics, requirements, articles, or scripts into stickman (stick figure) animated videos for faceless YouTube, Shorts, or TikTok content across 68 styles (A1-A35 Model Engine and B1-B33 Code Engine). Use when planning, scripting, storyboarding, or generating prompts for animated stickman explainers, stories, or kinetic line-animation videos.
+description: Turn topics, requirements, articles, or scripts into stickman (stick figure) animated videos for faceless YouTube, Shorts, or TikTok content across 69 styles (A1-A36 Model Engine and B1-B33 Code Engine). Use when planning, scripting, storyboarding, or generating prompts for animated stickman explainers, stories, or kinetic line-animation videos.
 ---
 
 # Directing Stickman Videos
 
-Turn any topic, article, or script into a structured director's treatment, storyboard, and self-contained ~10-second clip generation prompts (Model Engine A) or layered scene/asset production plans (Code Engine B) across 68 curated stickman visual styles.
+Turn any topic, article, or script into a structured director's treatment, storyboard, and self-contained ~10-second clip generation prompts (Model Engine A) or layered scene/asset production plans (Code Engine B) across 69 curated stickman visual styles.
 
 ## When to Use
 
@@ -16,12 +16,12 @@ Turn any topic, article, or script into a structured director's treatment, story
 
 ## Two Video Creation Engines
 
-1. **Model Engine (A1-A35)**: Feeds standalone ~10-second prompts and storyboards into video generation models (such as Google Flow / Veo) to render continuous shots with fluid motion and cinematic lighting.
+1. **Model Engine (A1-A36)**: Feeds standalone ~10-second prompts and storyboards into video generation models (such as Google Flow / Veo) to render continuous shots with fluid motion and cinematic lighting.
 2. **Code Engine (B1-B33)**: Breaks scenes into layered visual assets (characters, backgrounds, props) and timeline-paced animation specs for local/code-based rendering with voiceover, captions, and SFX.
 
-## Visual Style Catalog (68 Styles)
+## Visual Style Catalog (69 Styles)
 
-### Model Engine Styles (A1 – A35)
+### Model Engine Styles (A1 – A36)
 
 - **A1 - Classic Black & White**: Minimalist monochrome stick figure (hollow head, uniform medium line weight) on pure white (Light) or pure black (Dark) flat canvas, using at most 3 saturated accent colors on props/graphics.
 - **A2 - Modern Pop (Beanie Zeke)**: Minimalist 2D stick figure wearing a smooth bright red beanie (no pom-pom) and yellow t-shirt with black stick limbs and shorts.
@@ -60,6 +60,7 @@ Turn any topic, article, or script into a structured director's treatment, story
 - **A33 - Neon Noir Rain**: Rain-drenched midnight detective atmosphere with glowing neon signs reflecting across wet asphalt puddles.
 - **A34 - Baroque Oil Painting**: Stick figures dressed in classical aristocratic attire inside dramatic chiaroscuro Renaissance/Baroque oil paintings with antique gold framing.
 - **A35 - Warm Thick-Line 2D Cartoon**: Stylized chibi 2D cartoon characters with rounded-square heads, bold uniform black ink outlines, warm color palettes (terracotta, mustard yellow, warm brown, sage green) with soft-cel shading, and storybook domestic interior backgrounds with subtle depth-of-field blur.
+- **A36 - 2.5D Low-Poly Cel-Shaded Toon Hybrid**: Stylized faceted low-poly 3D geometric characters and environments blended with crisp 2D black cel-shaded ink outlines, flat-to-cel color shading, and isometric or angled 2.5D camera framing.
 
 ### Code Engine Styles (B1 – B33)
 
@@ -102,7 +103,7 @@ Turn any topic, article, or script into a structured director's treatment, story
 Before drafting any storyboard or prompts, confirm these four parameters. If any are missing (except duration, which defaults to 60s), ask for all missing items in one concise message and wait:
 
 1. **Source Material**: Topic, article, link, or script.
-2. **Engine & Style Code**: One of `A1`-`A35` or `B1`-`B33` (plus Light/Dark theme if choosing `A1` or `B1`).
+2. **Engine & Style Code**: One of `A1`-`A36` or `B1`-`B33` (plus Light/Dark theme if choosing `A1` or `B1`).
 3. **Aspect Ratio**: `16:9` (YouTube landscape) or `9:16` (Shorts / Reels / TikTok vertical).
 4. **Target Duration**: Multiples of 10 seconds (`30s`, `60s`, `90s`, `3min`, `5min`; defaults to `60s` = 6 clips if unspecified). Round non-multiples of 10 to the nearest 10-second step.
 
