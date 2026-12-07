@@ -10,7 +10,7 @@ Skill ini mengubah topik, artikel, tautan, atau naskah mentah menjadi dokumen *D
 
 * **Struktur Retensi Tinggi 5 Tahap:** *Golden Hook* -> *Disrupting Assumptions* -> *Unveiling Insider Secrets* -> *Ultimate Truth Revelation* -> *Elevation & Discussion* (serta struktur komedi *Setup -> Escalation -> Ironic Payoff* khusus untuk gaya `A3`).
 * **Penguncian Identitas Karakter & Suara (*Frozen Anchors*):** Mengulang deskripsi visual karakter dan profil suara narator secara utuh di setiap klip 10 detik untuk mencegah perubahan gaya antar-klip.
-* **Dua Mesin Produksi:** Mendukung **Model Engine (`A1`–`A36`)** untuk AI *video generator* (Google Flow, Veo, Kling, Runway) dan **Code Engine (`B1`–`B33`)** untuk animasi berbasis kode/aset berlapis.
+* **Dua Mesin Produksi:** Mendukung **Model Engine (`A1`–`A36`)** untuk AI *video generator* (Google Flow, Veo, Kling, Runway) dan **Code Engine (`B1`–`B34`)** untuk animasi berbasis kode/aset berlapis.
 * **Paket Publikasi Opsional:** Dapat membuatkan *prompt* *thumbnail*, 5 judul *high-CTR*, deskripsi berstempel waktu (*timestamp*), dan komentar pancingan diskusi setelah video selesai.
 
 ---
@@ -26,6 +26,7 @@ directing-stickman-videos/
 │   ├── preview-styles-a20-a34-b19-b33.png   # Gambar preview gaya A20-A34 & B19-B33
 │   ├── preview-style-a35.png                # Gambar preview referensi gaya A35
 │   └── preview-style-a36.png                # Gambar preview referensi gaya A36
+│   └── preview-style-B34.png                # Gambar preview referensi gaya B34
 ├── SKILL.md                                 # File instruksi utama skill (Setup Gate, Phase A & Phase B)
 └── README.md                                # Dokumentasi bahasa Indonesia & katalog lengkap 69 gaya visual
 ```
@@ -36,12 +37,12 @@ directing-stickman-videos/
 
 1. Unggah atau pasang folder skill ini ke dalam direktori skills asisten AI Anda.
 2. Mulai percakapan dengan memberikan topik, artikel, atau ide cerita (contoh: *"Buatkan video stikman 60 detik tentang sejarah tersembunyi Candi Borobudur"*).
-3. Lengkapi parameter **Setup Gate** (materi sumber, kode gaya `A1`–`A36` atau `B1`–`B33`, rasio aspek `16:9` / `9:16`, dan target durasi kelipatan 10 detik).
+3. Lengkapi parameter **Setup Gate** (materi sumber, kode gaya `A1`–`A36` atau `B1`–`B34`, rasio aspek `16:9` / `9:16`, dan target durasi kelipatan 10 detik).
 4. Setujui rancangan **Phase A** (*storyboard* & naskah), lalu gunakan **Phase B** untuk menghasilkan setiap klip video secara berurutan.
 
 ---
 
-## Galeri Preview Visual Lengkap (Seluruh 69 Gaya: `A1`–`A36` & `B1`–`B33`)
+## Galeri Preview Visual Lengkap (Seluruh 69 Gaya: `A1`–`A36` & `B1`–`B34`)
 
 Seluruh 69 variasi gaya visual telah dilengkapi *preview* visual yang tersimpan di folder `assets/` (serta kartu referensi `A36` yang ditampilkan pada pesan pembuatan paket ini):
 
@@ -61,7 +62,10 @@ Seluruh 69 variasi gaya visual telah dilengkapi *preview* visual yang tersimpan 
 <img src="assets/preview-style-a35.png" alt="Preview Style A35 - Warm Thick-Line 2D Cartoon" width="320" />
 
 ### 6. Referensi Gaya `A36` (*2.5D Low-Poly Cel-Shaded Toon Hybrid*)
-<img src="assets/preview-style-a36.jpg" alt="Preview Style A35 - Warm Thick-Line 2D Cartoon" width="320" />
+<img src="assets/preview-style-a36.jpg" alt="Preview Style A36 - 2.5D Low-Poly Cel-Shaded Toon Hybrid" width="320" />
+
+### 7. Referensi Gaya `B34` (*2D Flat Vector Cartoon*)
+<img src="assets/preview-style-b34.jpg" alt="Preview Style B34 - 2D Flat Vector Cartoon" width="320" />
 
 ---
 
@@ -69,7 +73,7 @@ Seluruh 69 variasi gaya visual telah dilengkapi *preview* visual yang tersimpan 
 
 Skill ini mendukung **69 gaya visual terkurasi** yang dibagi ke dalam dua mesin produksi utama:
 1. **Model Engine (`A1` – `A36`)**: Menghasilkan *prompt* video mandiri berdurasi ±10 detik untuk model AI generatif video (seperti Google Flow, Veo, Kling, Runway).
-2. **Code Engine (`B1` – `B33`)**: Memecah adegan menjadi aset berlapis (*layered assets*) dan spesifikasi animasi berbasis *timeline* untuk rendering kode/lokal.
+2. **Code Engine (`B1` – `B34`)**: Memecah adegan menjadi aset berlapis (*layered assets*) dan spesifikasi animasi berbasis *timeline* untuk rendering kode/lokal.
 
 ---
 
@@ -116,7 +120,7 @@ Skill ini mendukung **69 gaya visual terkurasi** yang dibagi ke dalam dua mesin 
 
 ---
 
-### B. Code Engine Styles (`B1` – `B33`)
+### B. Code Engine Styles (`B1` – `B34`)
 
 | Kode | Nama Gaya | Deskripsi & Karakteristik Visual | Preview Aset & Timeline |
 | :--- | :--- | :--- | :--- |
@@ -153,3 +157,4 @@ Skill ini mendukung **69 gaya visual terkurasi** yang dibagi ke dalam dua mesin 
 | **B31** | **Vintage Postcard** | Gaya kartu pos wisata tahun 1950-an dengan tekstur cetak lawas, stempel pos di sudut, warna pudar hangat, dan bingkai putih bergerigi. | *Bingkai kartu pos putih bergerigi + tekstur cetak pudar 1950-an + stempel pos + adegan wisata stikman.* |
 | **B32** | **Social Media Feed UI** | Stikman berinteraksi langsung di dalam antarmuka tiruan linimasa media sosial lengkap dengan tombol *like*, komentar melayang, dan notifikasi. | *Antarmuka kartu feed media sosial + animasi ikon hati/komentar melayang + stikman berinteraksi dengan UI.* |
 | **B33** | **Geometric Bauhaus** | Komposisi modernis Bauhaus yang tersusun dari lingkaran, segitiga, dan persegi warna primer yang dipadukan dengan figur stikman geometris. | *Komposisi bentuk lingkaran, segitiga, persegi warna merah-biru-kuning + figur stikman geometris minimalis.* |
+| **B34** | **2D Flat Vector Cartoon** | Komposisi modernis Bauhaus yang tersusun dari lingkaran, segitiga, dan persegi warna primer yang dipadukan dengan figur stikman geometris. | *Bentuk-bentuk vektor geometris yang tegas dengan garis yang rapi dan seragam, pengisian warna solid yang datar (tanpa gradien atau tekstur bergaya lukisan), rig karakter berlapis yang siap untuk format SVG, serta gerakan tweening yang dinamis dengan latar belakang berupa warna solid atau lapisan sederhana.* |
